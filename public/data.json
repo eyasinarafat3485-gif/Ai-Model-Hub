@@ -7,7 +7,7 @@
     "battingStyle": "Right-hand bat",
     "bowlingStyle": "Right-arm medium",
     "price": 750,
-    "playerImage": "https://i.ibb.co.com/mxDChrm/virat.webp"
+    "playerImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPO2-ecPWY1EcPN8Casm77mtR7qhUhIPK_4g&s"
   },
   {
     "playerName": "Babar Azam",
@@ -17,7 +17,7 @@
     "battingStyle": "Right-hand bat",
     "bowlingStyle": "Right-arm offbreak",
     "price": 730,
-    "playerImage": "src/assets/babar.jfif"
+    "playerImage": "https://i.ibb.co.com/VcTwWDFJ/Babar.avif"
   },
   {
     "playerName": "Joe Root",
@@ -27,7 +27,7 @@
     "battingStyle": "Right-hand bat",
     "bowlingStyle": "Right-arm offbreak",
     "price": 680,
-    "playerImage": "https://i.ibb.co.com/mxDChrm/virat.webp"
+    "playerImage": "https://i.ibb.co.com/BxSxc0p/Root.webp"
   },
   {
     "playerName": "Kane Williamson",
@@ -37,7 +37,7 @@
     "battingStyle": "Right-hand bat",
     "bowlingStyle": "Right-arm offbreak",
     "price": 690,
-    "playerImage": "https://i.ibb.co.com/mxDChrm/virat.webp"
+    "playerImage": "https://i.ibb.co.com/ymLry29y/Kane-Williamson.jpg"
   },
   {
     "playerName": "Shakib Al Hasan",
@@ -47,7 +47,7 @@
     "battingStyle": "Left-hand bat",
     "bowlingStyle": "Slow left-arm orthodox",
     "price": 670,
-    "playerImage": "https://i.ibb.co.com/mxDChrm/virat.webp"
+    "playerImage": "https://i.ibb.co.com/1JQhJmJp/Shakib-Al-Hasan.webp"
   },
   {
     "playerName": "Ben Stokes",
@@ -57,7 +57,7 @@
     "battingStyle": "Left-hand bat",
     "bowlingStyle": "Right-arm fast-medium",
     "price": 660,
-    "playerImage": "https://i.ibb.co.com/mxDChrm/virat.webp"
+    "playerImage": "https://i.ibb.co.com/4n5dVfKf/Ben-Stokes.avif"
   },
   {
     "playerName": "Jasprit Bumrah",
@@ -67,7 +67,7 @@
     "battingStyle": "Right-hand bat",
     "bowlingStyle": "Right-arm fast",
     "price": 650,
-    "playerImage": "https://i.ibb.co.com/mxDChrm/virat.webp"
+    "playerImage": "https://i.ibb.co.com/v4WQvC71/Jasprit-Bumrah.webp"
   },
   {
     "playerName": "Mitchell Starc",
@@ -77,6 +77,6 @@
     "battingStyle": "Left-hand bat",
     "bowlingStyle": "Left-arm fast",
     "price": 740,
-    "playerImage": "https://i.ibb.co.com/mxDChrm/virat.webp"
+    "playerImage": "https://i.ibb.co.com/TDfTbkmX/Mitchell-Starc.avif"
   }
 ]

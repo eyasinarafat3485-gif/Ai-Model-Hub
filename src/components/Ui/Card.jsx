@@ -27,7 +27,7 @@ const Card = ({ player, setCoin, coin, selectedPlayers, setSelectedPlayers }) =>
     return (
         <div className="card bg-base-100 shadow-sm">
             <figure>
-                <img className='p-4 rounded-md'
+                <img className='p-5 rounded-md max-h-70 min-h-70 max-w-70'
                     src={player?.playerImage}
                     alt="Shoes" />
             </figure>

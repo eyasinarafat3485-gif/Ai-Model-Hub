@@ -4,7 +4,7 @@ import logo from '../assets/logo.png'
 
 const Navbar = ({coin}) => {
     return (
-        <div className="navbar bg-base-100 shadow-sm flex px-19">
+        <div className="navbar bg-base-100 shadow-sm flex px-31">
             <div className="flex-1 ">
                 <img className='w-12 h-12' src={logo} alt="" />
             </div>

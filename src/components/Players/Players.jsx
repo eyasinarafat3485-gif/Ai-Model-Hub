@@ -11,7 +11,7 @@ const Players = ({ playersPromise, setCoin, coin }) => {
     // console.log(selectedType);
     const [selectedPlayers, setSelectedPlayers]= useState([])
     return (
-        <div className='w-[88%] mx-auto '>
+        <div className='w-[80%] mx-auto'>
 
             <div className='flex justify-between gap-4 items-center mb-10'>
                 {selectedType === "available" ? <h2 className='font-bold text-3xl'>Available Players</h2> : <h2 className='font-bold text-3xl'>Selected Players ({selectedPlayers.length}/{players.length})</h2>}
